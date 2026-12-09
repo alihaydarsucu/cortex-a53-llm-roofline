@@ -13,7 +13,7 @@ thermal behaviour for Qwen2.5-1.5B-Instruct across quantization levels, thread
 counts, and CPU/Vulkan backends. The first platform is the T3 Gemstone O1; the
 primary comparison is the Arduino UNO Q.
 
-[![Validate results](https://github.com/alihaydarsucu/edge-ai-llm-benchmark/actions/workflows/validate-results.yml/badge.svg)](https://github.com/alihaydarsucu/edge-ai-llm-benchmark/actions/workflows/validate-results.yml)
+[![Validate results](https://github.com/alihaydarsucu/cortex-a53-llm-roofline/actions/workflows/validate-results.yml/badge.svg)](https://github.com/alihaydarsucu/cortex-a53-llm-roofline/actions/workflows/validate-results.yml)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](DATA-LICENSE.md)
 [![Status: work in progress](https://img.shields.io/badge/status-work%20in%20progress-orange.svg)](#project-status)
@@ -208,8 +208,8 @@ Read the full protocol, including threats to validity, in
 ### 1. Clone and build llama.cpp
 
 ```bash
-git clone https://github.com/alihaydarsucu/edge-ai-llm-benchmark.git
-cd edge-ai-llm-benchmark
+git clone https://github.com/alihaydarsucu/cortex-a53-llm-roofline.git
+cd cortex-a53-llm-roofline
 
 git clone https://github.com/ggml-org/llama.cpp.git
 cd llama.cpp
@@ -365,7 +365,7 @@ Until then, cite the repository:
   author  = {Sucu, Ali Haydar},
   title   = {Edge AI LLM Inference Benchmarking on T3 Gemstone O1 and Arduino UNO Q},
   year    = {2026},
-  url     = {https://github.com/alihaydarsucu/edge-ai-llm-benchmark},
+  url     = {https://github.com/alihaydarsucu/cortex-a53-llm-roofline},
   note    = {Work in progress; preliminary and incomplete dataset}
 }
 ```

@@ -22,7 +22,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/alihaydarsucu/edge-ai-llm-benchmark",
+      "identifier": "https://github.com/alihaydarsucu/cortex-a53-llm-roofline",
       "relation": "isSupplementTo",
       "scheme": "url"
     }
