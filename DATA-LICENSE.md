@@ -26,4 +26,4 @@ Suggested attribution:
 > (CC BY 4.0)
 
 The source code in `scripts/` and `analysis/` is licensed separately under the
-MIT License; see [LICENSE](LICENSE).
+MITNC-1.0 License; see [LICENSE](LICENSE).

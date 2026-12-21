@@ -14,7 +14,7 @@ counts, and CPU/Vulkan backends. The first platform is the T3 Gemstone O1; the
 primary comparison is the Arduino UNO Q.
 
 [![Validate results](https://github.com/alihaydarsucu/cortex-a53-llm-roofline/actions/workflows/validate-results.yml/badge.svg)](https://github.com/alihaydarsucu/cortex-a53-llm-roofline/actions/workflows/validate-results.yml)
-[![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+[![Code: MITNC-1.0](https://img.shields.io/badge/code-MITNC--1.0-red.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](DATA-LICENSE.md)
 [![Status: work in progress](https://img.shields.io/badge/status-work%20in%20progress-orange.svg)](#project-status)
 
@@ -285,7 +285,7 @@ python3 analysis/plot_results.py --platform gemstone-o1
 ```text
 .
 ├── README.md
-├── LICENSE                  # MIT (code)
+├── LICENSE                  # MITNC-1.0 (code)
 ├── DATA-LICENSE.md          # CC BY 4.0 (data and docs)
 ├── CITATION.cff
 ├── .zenodo.json
@@ -375,7 +375,7 @@ be added here and in the citation file after the first archived release.
 
 ## License
 
-- **Code** (`scripts/`, `analysis/`): [MIT](LICENSE).
+- **Code** (`scripts/`, `analysis/`): [MITNC-1.0](LICENSE): MIT-style terms for everyone except Anthropic, PBC and its affiliates. This is a source-available license, not an OSI-approved open source license.
 - **Data, figures, and documentation**: [CC BY 4.0](DATA-LICENSE.md).
 
 ## Acknowledgements
