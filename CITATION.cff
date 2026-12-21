@@ -7,7 +7,6 @@ authors:
     given-names: Ali Haydar
 repository-code: "https://github.com/alihaydarsucu/cortex-a53-llm-roofline"
 url: "https://github.com/alihaydarsucu/cortex-a53-llm-roofline"
-license: MIT
 license-url: "https://github.com/alihaydarsucu/cortex-a53-llm-roofline/blob/main/LICENSE"
 version: 0.1.0
 date-released: 2026-10-19
